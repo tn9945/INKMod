@@ -1,6 +1,10 @@
 # INKMod 통합 모드 간편설치기
 
-[Windows용 INKMod 다운로드](https://github.com/tn9945/INKMod/releases/latest/download/INKMod_Installer.exe) · [버전별 다운로드](https://github.com/tn9945/INKMod/releases/latest)
+[다운로드]
+
+[Windows용 INKMod 다운로드](https://github.com/tn9945/INKMod/releases/latest/download/INKMod_Installer.exe)
+
+[버전별 다운로드](https://github.com/tn9945/INKMod/releases/latest)
 
 Minecraft Java Edition에서 원하는 모드를 골라 한 번에 설치할 수 있습니다.
 
