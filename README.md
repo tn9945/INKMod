@@ -35,16 +35,17 @@ Minecraft Java Edition에서 INKChat, 한글 초성 아이템 찾기, INKBends �
 
 ## Windows에서 설치
 
-1. Minecraft Java Edition을 한 번 실행한 후 게임과 런처를 종료하세요.
-2. Windows x64용 INKMod를 실행하고 평소 사용하는 런처, 게임 버전과 프로필을 선택하세요.
-3. 원하는 모드를 체크하고 **한 번에 설치**를 누르세요. 런처에서 설치기가 안내한 프로필을 실행하세요.
+1. Minecraft Java Edition에서 설치할 프로필을 한 번 실행하세요.
+2. Windows x64용 INKMod에서 평소 사용하는 런처, 게임 버전과 프로필을 선택하세요. 목록에 없으면 **직접 선택**에서 런처의 실제 인스턴스 또는 게임 폴더를 지정하세요.
+3. 원하는 모드를 체크하고 **한 번에 설치**를 누르세요. Windows 설치기는 선택한 프로필의 게임을 종료한 뒤 설치합니다. 멀티플레이 접속은 이때 끊기며, 싱글플레이에서는 게임이 월드를 저장하고 종료할 때까지 기다립니다.
+4. 설치가 끝나면 사용하던 런처가 열립니다. 원하는 때에 설치기가 안내한 프로필을 선택하고 **플레이**를 누르세요. 두 프로필이 같은 폴더를 사용해 구분하기 어려우면 설치기가 해당 게임을 직접 종료하도록 안내합니다.
 
 ## macOS에서 설치
 
 1. 공식 Minecraft Launcher로 설치할 버전의 Java Edition을 한 번 실행한 뒤 게임과 런처를 완전히 종료하세요. M1 MacBook Air를 포함한 Apple Silicon Mac과 Intel Mac은 같은 설치기를 사용합니다. 설치기 자체의 최소 요구 사항은 macOS 12입니다.
 2. macOS용 ZIP을 더블 클릭해 압축을 풀고 **INKMod.app**을 여세요. 공식 배포본을 받았는데 개발자 확인 메시지로 열리지 않으면 다운로드 확인 안내를 참고하세요. [다운로드 파일 확인](https://github.com/tn9945/INKMod/blob/main/docs/code-signing.md)
 3. **Minecraft Launcher → 게임 버전 → fabric**을 선택하세요. Forge를 사용한다면 해당 게임 버전의 Forge 클라이언트를 먼저 설치하고 **forge**를 선택하세요. [Fabric macOS 안내](https://docs.fabricmc.net/players/installing-fabric/macos) · [Minecraft Forge](https://files.minecraftforge.net/)
-4. 원하는 모드를 체크하고 **선택 항목 설치**를 누르세요. 공식 런처의 **설치 설정**에서 `INKMod 26.3 · fabric`처럼 표시된 프로필로 실행하세요. 프로필이 보이지 않으면 설치 설정에서 모드가 적용된 프로필 표시를 켜세요.
+4. 원하는 모드를 체크하고 **선택 항목 설치**를 누르세요. 설치가 끝나면 선택한 런처가 열립니다. 공식 런처에서는 **설치 설정**에서 `INKMod 26.3 · fabric`처럼 표시된 프로필을 선택하고 **플레이**를 누르세요. 프로필이 보이지 않으면 설치 설정에서 모드가 적용된 프로필 표시를 켜세요.
 5. 공식 런처의 INKMod 프로필은 전용 게임 폴더를 사용합니다. 기존 월드는 원래 프로필에서 열 수 있습니다. 인크서버에는 **멀티플레이 → 서버 추가**에서 `inksv.kr`을 입력하세요.
 
 Mac 공식 런처 기본 폴더는 `~/Library/Application Support/minecraft`입니다. Finder에서 **⌘⇧G**를 누르면 경로를 입력할 수 있습니다. Prism이나 CurseForge 사용자는 해당 런처에서 인스턴스를 한 번 실행한 뒤 게임과 런처를 닫고, INKMod에서 런처와 인스턴스 폴더를 선택하세요.
