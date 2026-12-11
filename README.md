@@ -23,15 +23,40 @@ Minecraft Java Edition에서 INKChat, INKFont, 한글 초성 아이템 찾기, I
 
 ## INKBends 동작 예시
 
-인크서버 대교 경기 맵의 촬영용 복사본에서 갑옷을 벗은 `tn9945` 스킨으로 촬영했습니다. Minecraft Java 26.3 Fabric에서 보이는 실제 게임 화면입니다.
+아래는 Windows용 Minecraft Java 26.3 Fabric에서 **INKBends 1.3.0-beta.2 시험판**으로 촬영한 실제 게임 화면입니다. 인크서버 대교 경기 맵의 복사본에서 플레이어 동작은 모두 갑옷을 벗은 `tn9945` 스킨으로 촬영했습니다. [최신 정식판 다운로드](https://github.com/tn9945/INKMod/releases/latest)
 
-**이동과 착지**
+**걷기 · 스프린트 점프 · 착지**
 
-![대교 차도에서 걷는 모습, 스프린트 점프 중 한쪽 무릎을 굽힌 모습, 착지할 때 두 다리를 굽힌 모습](docs/images/inkbends-bridge-movement.png)
+![차도를 걷는 옆모습, 달리다 뛰어올라 무릎을 접는 순간, 도로에 내려서며 무릎을 굽힌 정면 모습](docs/images/inkbends-bridge-movement.png)
 
-**전투와 방어**
+**검 콤보 · 활 · 방패**
 
-![대교에서 검을 베며 남긴 흰 잔상, 활시위를 당긴 양팔, 방패 뒤로 몸을 돌린 자세](docs/images/inkbends-bridge-combat.png)
+![손목을 틀어 검끝이 잔상을 그리는 순간, 활시위를 당긴 양팔, 방패를 몸 앞으로 당긴 자세](docs/images/inkbends-bridge-combat.png)
+
+<details>
+<summary>달리기·수영·비행 등 이동 동작 6가지</summary>
+
+![달리기, 달리면서 점프하는 정면 모습, 웅크려 걷기, 사다리 오르기, 수영, 크리에이티브 비행](docs/images/inkbends-bridge-travel.png)
+
+</details>
+
+<details>
+<summary>맨손·투사체·음식·포션 동작 7가지</summary>
+
+![맨손으로 주먹을 뻗는 모습, 석궁 장전, 삼지창 투척, 눈덩이 던지기, 날아가는 화살의 궤적](docs/images/inkbends-bridge-items.png)
+
+![사과를 입으로 가져가는 모습과 포션 병을 들어 마시는 모습](docs/images/inkbends-bridge-use.png)
+
+</details>
+
+<details>
+<summary>좀비·거미·늑대 등 몹 동작 11가지</summary>
+
+![좀비의 전진, 활을 든 스켈레톤, 거미의 도약과 벽 타기, 늑대의 앉은 자세, 철 골렘의 공격](docs/images/inkbends-bridge-creatures.png)
+
+![대교 위의 크리퍼, 주민, 마녀, 소와 수중에서 헤엄치는 오징어](docs/images/inkbends-bridge-world.png)
+
+</details>
 
 게임에서 **G**를 누르면 이동·전투 모션, 몹별 모션, 검기·화살 궤적을 선택할 수 있습니다. 단축키는 **설정 → 조작 → 키 설정**에서 변경하세요. 멀티플레이에서도 모드를 설치한 이용자의 화면에 표시됩니다.
 
