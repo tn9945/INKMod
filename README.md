@@ -2,6 +2,8 @@
 
 Minecraft Java Edition에서 INKChat, INKFont, 한글 초성 아이템 찾기, INKBends 중 원하는 항목을 한 번에 설치할 수 있습니다.
 
+**INKMod 3.2.0**에는 INKBends 1.3.0, INKChat 2.0.1, 한글 초성 아이템 찾기 1.1.0이 포함됩니다. INKFont도 따로 선택할 수 있습니다.
+
 [다운로드]
 
 [Windows용 INKMod 다운로드](https://github.com/tn9945/INKMod/releases/latest/download/INKMod_Installer.exe)
@@ -23,7 +25,7 @@ Minecraft Java Edition에서 INKChat, INKFont, 한글 초성 아이템 찾기, I
 
 ## INKBends 동작 예시
 
-아래는 Windows용 Minecraft Java 26.3 Fabric에서 **INKBends 1.3.0-beta.2 시험판**으로 촬영한 실제 게임 화면입니다. 인크서버 대교 경기 맵의 복사본에서 플레이어 동작은 모두 갑옷을 벗은 `tn9945` 스킨으로 촬영했습니다. [최신 정식판 다운로드](https://github.com/tn9945/INKMod/releases/latest)
+아래는 Windows용 Minecraft Java 26.3 Fabric에서 INKBends 1.3.0 개발 중에 촬영한 실제 게임 화면입니다. 정식판에서는 일부 동작이 더 부드러워졌습니다. 인크서버 대교 경기 맵의 복사본에서 플레이어 동작은 모두 갑옷을 벗은 `tn9945` 스킨으로 촬영했습니다. [최신 정식판 다운로드](https://github.com/tn9945/INKMod/releases/latest)
 
 **걷기 · 스프린트 점프 · 착지**
 
