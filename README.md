@@ -2,7 +2,7 @@
 
 Minecraft Java Edition에서 INKChat, INKFont, 한글 초성 아이템 찾기, INKBends 중 원하는 항목을 한 번에 설치할 수 있습니다.
 
-**INKMod 3.3.0**에는 INKBends 1.4.0, INKChat 2.0.1, 한글 초성 아이템 찾기 1.1.0이 포함됩니다. INKFont도 따로 선택할 수 있습니다.
+**INKMod 3.3.1**에는 INKBends 1.4.0, INKChat 2.0.1, 한글 초성 아이템 찾기 1.1.0이 포함됩니다. INKFont도 따로 선택할 수 있습니다.
 
 [다운로드]
 
